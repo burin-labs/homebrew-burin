@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 22
       - name: Install signed publication runtime
-        uses: burin-labs/harn/.github/actions/setup-harn@fb7275fa91979fd332edfcc7fdd5e70ce3026c2d
+        uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
           version-file: script/signed-commit/.harn-version
       - name: Verify released signed publication adapter
