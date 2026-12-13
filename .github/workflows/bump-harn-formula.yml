@@ -29,7 +29,7 @@ jobs:
       # credentials cannot supersede the App that owns the server-side commit.
       - name: Mint GitHub App token
         id: app-token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
@@ -51,7 +51,7 @@ jobs:
           node-version: 22
 
       - name: Install the signed publication runtime
-        uses: burin-labs/harn/.github/actions/setup-harn@fb7275fa91979fd332edfcc7fdd5e70ce3026c2d
+        uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
           version-file: script/signed-commit/.harn-version
 
