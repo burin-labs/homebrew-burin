@@ -67,7 +67,7 @@ export function renderFormula({ version, binaries }) {
   desc "AI-native terminal coding workbench"
   homepage "https://burincode.com/"
   version "${version}"
-  license :cannot_represent
+  license any_of: ["MIT", "Apache-2.0"]
 
 ${renderPlatformBlocks(binaries)}
   def install
