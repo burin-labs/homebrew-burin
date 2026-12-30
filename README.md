@@ -1,33 +1,29 @@
 # Homebrew tap for Burin
 
-> **Pre-release software, not yet supported.** Everything in this tap is under
-> active development ahead of a public launch. Expect breaking changes between
-> releases, including to command line interfaces and on-disk formats. There is
-> no compatibility guarantee between any two versions and no support channel.
-> If you found this tap before launch, install it expecting to be surprised.
-
-Releases move quickly — often more than one a day. `brew upgrade` often; an
-install left alone for a few days is likely to be several releases behind, and
-running a stale build means running bugs that are already fixed upstream.
-
-This tap is prepared for the public launch, but the stable install channel is
-still gated until Burin Code distribution is explicitly enabled.
-
-Once launch is enabled:
+This tap installs [Harn](https://harnlang.com/), the runtime and CLI for building
+AI agents, including `harn serve acp` for third-party ACP hosts:
 
 ```sh
 brew tap burin-labs/burin
 brew install harn
-brew install burin
-brew install --cask burin-code
 ```
 
-`harn` installs the Harn runtime and CLI, including `harn serve acp` for
-third-party ACP hosts. `burin` installs the cross-platform terminal UI.
-`burin-code` installs the macOS IDE from the signed DMG release artifact.
+Harn is a free, open-source project with one maintainer. It is pre-1.0, so
+expect breaking changes between releases, including to the command line and
+on-disk formats. Support is best effort. Releases move quickly, so run
+`brew upgrade harn` often.
 
-The `burin` formula and `burin-code` cask are generated from the
-`release.json` asset published by `burin-labs/burin-code` releases:
+## Burin is not installable from this tap
+
+The `burin` formula and `burin-code` cask are disabled because Burin has no
+published release. Build Burin from source instead: the
+[Burin README](https://github.com/burin-labs/burin#install-from-source) has the
+steps for the terminal UI and the macOS IDE.
+
+## How the files are generated
+
+If Burin publishes a release, the `burin` formula and `burin-code` cask are
+generated from its `release.json` asset on `burin-labs/burin-releases`:
 
 ```sh
 node script/update-from-release.mjs --release-manifest /path/to/release.json

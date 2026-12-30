@@ -1,6 +1,8 @@
 # Releasing the tap
 
-When the public release is published, the tap needs **one commit**: regenerate
+The Harn formula updates itself after each Harn release. This page covers Burin,
+which has no published release and none scheduled, so its formula and cask are
+disabled. If a Burin release is published, the tap needs **one commit**: regenerate
 the formula and cask from the newest release manifest, and merge.
 
 ```sh
@@ -10,7 +12,7 @@ node script/update-from-release.mjs --release-manifest release.json
 
 Commit the changed `Formula/burin.rb`, `Casks/burin-code.rb`, and `README.md`.
 Flip `publicInstallEnabled` in the same commit after anonymous downloads pass.
-The source repository remains private. The generator owns the public release
+Regenerating drops the `disable!` lines. The generator owns the public release
 repository used by its artifact allowlist and CI's release discovery.
 
 ## Before that commit can work
@@ -44,12 +46,12 @@ cleanly and then fails for the user.
    the remaining payload stays together in `libexec`.
    The separate `harn` formula does not supply Burin's runtime.
 6. **`burin-releases` assets are publicly readable.** This is what the
-   whole flip is waiting on.
+   whole switch is waiting on.
 
 ## The switch: `public-install.json`
 
 `public-install.json` states, as one typed fact, whether the public can install
-`burin` today. It is the only thing the launch flip has to change in this
+`burin` today. It is the only thing that switch has to change in this
 repository, and CI refuses to disagree with it in either direction.
 
 ```json
@@ -74,10 +76,9 @@ Flip it in the same commit that regenerates the formula, never before and never
 after.
 
 Note that `script/update-from-release.mjs` also rewrites `README.md`, and the
-generated README does not carry the hand-written pre-release warning that the
-committed one does. Regenerating at launch will drop that warning. That is
-probably correct at launch, but decide it deliberately rather than discovering
-it in the diff.
+generated README does not carry the hand-written notes that the committed one
+does. Decide deliberately whether to keep them rather than discovering the loss
+in the diff.
 
 ## What changes on its own
 

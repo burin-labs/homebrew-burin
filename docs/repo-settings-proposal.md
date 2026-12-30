@@ -1,5 +1,8 @@
 # Repository settings proposal for burin-labs/homebrew-burin
 
+> **Historical.** Written 2026-09-01, before Burin became a source-built hobby
+> project. No launch is planned.
+
 This file proposes changes. It does not apply them. Repository and
 organization settings are the founder's to change, so treat every item below
 as a recommendation waiting on a decision.

@@ -166,7 +166,7 @@ CI always runs \`brew style\`, \`brew audit\`, and the generator fixture tests.
 Install smoke runs when the referenced release assets are publicly reachable.
 
 See [RELEASING.md](RELEASING.md) for what has to be true before a regenerated
-formula actually installs, and what changes when \`burin-code\` goes public.
+formula actually installs.
 `
 }
 
