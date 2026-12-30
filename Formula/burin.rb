@@ -1,7 +1,7 @@
 class Burin < Formula
   desc "AI-native terminal coding workbench"
   homepage "https://burincode.com/"
-  license :cannot_represent
+  license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/burin-labs/burin.git", branch: "main"
 
   disable! date: "2026-12-30", because: "has no published release; build it from https://github.com/burin-labs/burin"

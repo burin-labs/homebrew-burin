@@ -98,7 +98,7 @@ export function renderHarnFormula({ version, tag, assets }) {
   homepage "https://harnlang.com/"
   # Homebrew misreads x86_64 target triples as versions unless they are pinned.
   version "${version}"
-  license "Apache-2.0"
+  license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?

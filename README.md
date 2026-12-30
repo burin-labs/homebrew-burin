@@ -49,3 +49,8 @@ pull request, observed checks, and eventual merge fields.
 
 CI always runs `brew style`, `brew audit`, and the generator fixture tests.
 Install smoke runs when the referenced release assets are publicly reachable.
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
