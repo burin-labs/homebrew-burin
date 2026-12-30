@@ -7,6 +7,8 @@ cask "burin-code" do
   desc "AI-native coding workbench"
   homepage "https://burincode.com/"
 
+  disable! date: "2026-12-30", because: "has no published release; build it from https://github.com/burin-labs/burin"
+
   depends_on macos: :sonoma
 
   app "Burin Code.app"

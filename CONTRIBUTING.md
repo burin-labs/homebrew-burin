@@ -14,7 +14,7 @@ release bump, usually within a day.
 Report the problem where the software is built, not where it is packaged.
 
 - Something wrong with the Burin Code app or the `burin` CLI:
-  <https://github.com/burin-labs/burin-code/issues>
+  <https://github.com/burin-labs/burin/issues>
 - Something wrong with the Harn runtime or the `harn` CLI:
   <https://github.com/burin-labs/harn/issues>
 
@@ -23,10 +23,9 @@ not install, a stale or wrong version pin, a checksum that does not match, or
 a broken download URL. Include the output of `brew config` and the failing
 `brew install` output.
 
-Burin is pre-release software ahead of a public launch. Breaking changes
-between releases are expected, including to command line interfaces and
-on-disk formats, and there is no support channel yet. `README.md` says the
-same thing at more length.
+Burin and Harn are free, open-source projects with one maintainer, so support
+is best effort. The tap installs Harn today; Burin builds from source. See
+`README.md`.
 
 ## If you have write access here
 
@@ -45,7 +44,7 @@ Use `[Area] Sentence case`, where the area is one of `Formula`, `CI`, or
 
 - `[Formula] Use pkgshare in the generated burin formula`
 - `[CI] Stop reporting green on a head-only formula smoke`
-- `[Docs] Say which install channel is gated before launch`
+- `[Docs] Say which install channel is disabled`
 
 Keep the title on one line, under about 70 characters, and say what changed
 rather than which files moved. Capitalize the first word after the bracket and

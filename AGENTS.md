@@ -6,7 +6,7 @@ Use `[Area] Sentence case`. The area is one of `Formula`, `CI`, or `Docs`.
 
 - `[Formula] Use pkgshare in the generated burin formula`
 - `[CI] Stop reporting green on a head-only formula smoke`
-- `[Docs] Say which install channel is gated before launch`
+- `[Docs] Say which install channel is disabled`
 
 Keep the title on one line, under about 70 characters. Say what changed, not
 which files moved. Capitalize the first word after the bracket and leave the
