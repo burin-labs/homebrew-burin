@@ -2,26 +2,26 @@ class Harn < Formula
   desc "Programmable agent runtime and ACP backend"
   homepage "https://harnlang.com/"
   # Homebrew misreads x86_64 target triples as versions unless they are pinned.
-  version "0.10.207"
+  version "0.10.208"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/burin-labs/harn/releases/download/v#{version}/harn-aarch64-apple-darwin.tar.gz"
-      sha256 "447b32600907e24c957314be54812b76816828e13d366fcdff59a15e90325460"
+      sha256 "026ea0ff6245489ab4f6aa852deed6ed173ad9bbc080d99d361c1603956305d8"
     else
       url "https://github.com/burin-labs/harn/releases/download/v#{version}/harn-x86_64-apple-darwin.tar.gz"
-      sha256 "1314ff591cd066cc287d76fa06dc60a5c7c28101096c6fc78a4a8f5b47e182cd"
+      sha256 "4567868d5f17a1a00a64c0689c72798b86102273a8abaea408b8ebe514e4efa7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/burin-labs/harn/releases/download/v#{version}/harn-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d693331180da61ba76db5efdd1d0d2d9396656370227930b0647f2855325c092"
+      sha256 "a6229018ac9dc59957bea8a4960b44a9a073901f6ca5bff7f165491f50321596"
     else
       url "https://github.com/burin-labs/harn/releases/download/v#{version}/harn-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "88e735ab97e6200fab82978949694eaf0b98010f784619c4e3c74c9a0a5d5646"
+      sha256 "00b7903141f1970374eb0c80d91886a34f4f92ea0246efaa1b824109d5897ea5"
     end
   end
 
